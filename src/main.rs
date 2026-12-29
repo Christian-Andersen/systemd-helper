@@ -57,7 +57,7 @@ fn app(terminal: &mut DefaultTerminal) -> std::io::Result<()> {
 }
 
 fn render_table(frame: &mut Frame<'_>, units: &ListUnits, state: &mut TableState) {
-    let header = Row::new(["unit", "load", "active", "sub", "description"])
+    let header = Row::new(["UNIT", "LOAD", "ACTIVE", "SUB", "DESCRIPTION"])
         .style(
             Style::default()
                 .fg(Color::Yellow)
