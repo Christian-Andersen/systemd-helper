@@ -2,7 +2,7 @@ set dotenv-load
 set default-list
 
 check:
-    prek run --all-files --no-group slow
+    prek run --all-files
 
 audit:
     prek run audit --all-files
@@ -10,11 +10,11 @@ audit:
 test:
     prek run test --all-files --verbose
 
-build *args:
-    cargo build --release {{ args }}
+build:
+    cargo build --release
 
 ci:
     prek run --all-files
 
-run *args:
-    cargo run {{ args }}
+run:
+    cargo run
